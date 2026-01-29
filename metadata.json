@@ -1,0 +1,7 @@
+{
+  "name": "AutoManager Pro",
+  "description": "A comprehensive car rental management system with multi-language support (French/Arabic), maintenance alerts, expense tracking, and advanced reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
